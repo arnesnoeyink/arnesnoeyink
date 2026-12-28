@@ -14,13 +14,13 @@
 
 ## 🛠️ Tech & Tools
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/ROS_1-Noetic-22314E?logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/ROS_2-Humble-22314E?logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/ROS_2-Lyrical-22314E?logo=ros&logoColor=white" />
 </p>
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white" />
