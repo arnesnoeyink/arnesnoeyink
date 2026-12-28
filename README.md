@@ -26,7 +26,7 @@
   <img src="https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white" />
   <img src="https://img.shields.io/badge/PlotJuggler-1F6FEB?logo=databricks&logoColor=white" />
 </p>
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white" />
 </p>
