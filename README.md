@@ -4,8 +4,6 @@
 
 # Hi, I'm Arne Snoeyink
 
----
-
 <!-- ============================= -->
 <!--             ABOUT ME          -->
 <!-- ============================= -->
@@ -33,8 +31,6 @@
   <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white" />
 </p>
 
----
-
 <!-- ============================= -->
 <!--           MY PROJECTS         -->
 <!-- ============================= -->
@@ -50,8 +46,6 @@
 ## Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arne-snoeyink-774b6a236/)  
-
----
 
 <!-- ============================= -->
 <!--           GITHUB STATS        -->
