@@ -10,8 +10,6 @@
 <!--             ABOUT ME          -->
 <!-- ============================= -->
 
----
-
 <!-- ============================= -->
 <!--         TECH & TOOLS          -->
 <!-- ============================= -->
@@ -34,6 +32,8 @@
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white" />
 </p>
+
+---
 
 <!-- ============================= -->
 <!--           MY PROJECTS         -->
