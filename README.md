@@ -2,7 +2,7 @@
 <!--          INTRODUCTION         -->
 <!-- ============================= -->
 
-# Hi, I'm Arne Snoeyink
+# Hi, I'm Arne Snoeyink 👋
 
 <!-- ============================= -->
 <!--             ABOUT ME          -->
@@ -12,7 +12,7 @@
 <!--         TECH & TOOLS          -->
 <!-- ============================= -->
 
-## Tech & Tools
+## 🛠️ Tech & Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/ROS_1-Noetic-22314E?logo=ros&logoColor=white" />
@@ -43,14 +43,14 @@
 <!--          CONNECT WITH ME      -->
 <!-- ============================= -->
 
-## Socials
+## 🤝 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arne-snoeyink-774b6a236/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arne-snoeyink-774b6a236/)
 
 <!-- ============================= -->
 <!--           GITHUB STATS        -->
 <!-- ============================= -->
 
-## GitHub Stats  
+## 📊 GitHub Stats
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=arnesnoeyink)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=arnesnoeyink)](https://github.com/stats-organization/github-stats-extended)
